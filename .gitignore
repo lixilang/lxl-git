@@ -1,0 +1,15 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 临时与日志文件
+*.log
+*.tmp
+*.bak
